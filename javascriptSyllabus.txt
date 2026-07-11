@@ -1,0 +1,203 @@
+Complete JavaScript Syllabus
+Module 1: JavaScript Basics
+Introduction to JavaScript
+Features of JavaScript
+JavaScript Execution
+Variables (var, let, const)
+Data Types
+Comments
+Console Methods
+Type Conversion
+Module 2: Operators
+Arithmetic Operators
+Assignment Operators
+Comparison Operators
+Logical Operators
+Unary Operators
+Bitwise Operators
+Ternary Operator
+Nullish Coalescing (??)
+Optional Chaining (?.)
+Module 3: Control Statements
+if
+if...else
+else if
+Nested if
+switch
+Module 4: Loops
+for
+while
+do...while
+for...of
+for...in
+Nested Loops
+break
+continue
+Pattern Programs
+Module 5: Functions
+Function Declaration
+Function Expression
+Anonymous Function
+Arrow Function
+Callback Function
+Higher-Order Function
+Parameters & Arguments
+Return Statement
+Default Parameters
+Rest Parameters
+Spread Operator
+Recursion
+Module 6: Strings
+String Creation
+Template Literals
+String Methods
+String Searching
+String Extraction
+String Manipulation
+Module 7: Arrays
+Array Creation
+Array Access
+Array Update
+Array Methods
+Array Iteration Methods (forEach, map, filter, reduce, etc.)
+Multidimensional Arrays
+Module 8: Objects
+Object Creation
+Properties
+Methods
+this Keyword
+Object Destructuring
+Object Methods
+Nested Objects
+Module 9: ES6 Features
+let & const
+Arrow Functions
+Template Literals
+Destructuring
+Spread & Rest Operators
+Default Parameters
+Modules (import / export)
+Optional Chaining
+Nullish Coalescing
+Module 10: Classes & OOP
+Class
+Object
+Constructor
+Encapsulation
+Inheritance
+extends
+super
+Method Overriding
+Static Methods
+Getters & Setters
+Mixins
+Module 11: Exception Handling
+try
+catch
+finally
+throw
+Custom Errors
+Module 12: Date & Math
+Date Object
+Date Methods
+Math Object
+Random Numbers
+Module 13: JSON
+JSON Syntax
+JSON.parse()
+JSON.stringify()
+Module 14: Asynchronous JavaScript
+Synchronous vs Asynchronous
+Callbacks
+Callback Hell
+Promises
+Promise Chaining
+Promise.all()
+Promise.race()
+async / await
+Module 15: DOM (Document Object Model)
+Selecting Elements
+DOM Traversal
+Changing Content
+Attributes
+Styles
+Event Handling
+Event Bubbling & Capturing
+Module 16: Events
+Mouse Events
+Keyboard Events
+Form Events
+Window Events
+Event Object
+Module 17: Browser APIs
+Timers (setTimeout, setInterval)
+Local Storage
+Session Storage
+Cookies
+Fetch API
+Module 18: Regular Expressions (RegEx)
+Pattern Matching
+Validation
+Flags
+Character Classes
+Quantifiers
+Module 19: Modules
+ES Modules
+import
+export
+export default
+Module 20: Node.js Basics
+Introduction to Node.js
+npm
+package.json
+Built-in Modules
+File System (fs)
+Path Module
+Module 21: Advanced JavaScript
+Closures
+Lexical Scope
+Hoisting
+Scope (Global, Function, Block)
+Execution Context
+Call Stack
+Event Loop
+Memory Management
+call()
+apply()
+bind()
+Currying
+Debouncing
+Throttling
+Module 22: Coding Practice
+Number Programs
+String Programs
+Array Programs
+Object Programs
+Pattern Programs
+Logical Problems
+Interview Coding Questions
+Recommended Learning Order
+JavaScript Basics
+Operators
+Control Statements
+Loops
+Functions
+Strings
+Arrays
+Objects
+ES6 Features
+Classes & OOP
+Exception Handling
+Date & Math
+JSON
+Asynchronous JavaScript
+DOM
+Events
+Browser APIs
+Regular Expressions
+Modules
+Node.js Basics
+Advanced JavaScript
+Coding Practice
+
+This sequence takes you from beginner to advanced JavaScript and prepares you for automation frameworks like Playwright, Selenium (JavaScript), Cypress, and WebdriverIO.
