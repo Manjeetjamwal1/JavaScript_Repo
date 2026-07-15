@@ -5,6 +5,7 @@ export class classDemo1{
     grade:"A"
 };
 
+
   displaydetails(student){   
     console.log("Name:", student.name);
     console.log("Age:", student.age);
